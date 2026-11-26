@@ -108,9 +108,6 @@ Shared migration notice: _Kaiten MCP and OpenCode MCP are now developed in
 nones-tools/nones-mcp. Package names, commands, changelogs and docs are
 unchanged._
 
-Both notices keep the package name, install command, changelog, docs and
-history links intact; only the canonical source location changes.
-
 ## Routes
 
 - Kaiten MCP setup, configuration and guardrails:
